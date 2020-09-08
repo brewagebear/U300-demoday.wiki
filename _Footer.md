@@ -1,0 +1,1 @@
+© 2020 SeanSin & BrianLee & ShineJung(ChungBuk National University of Software Engineering)
